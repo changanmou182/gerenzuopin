@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero" id="home">
+        <div class="hero-inner">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            <span>[NEW] // VERSION 1.0 NOW LIVE</span>
+          </div>
+          <div class="hero-title-block">
+            <h1>MY PERSONAL <span>WEBSITE.</span></h1>
+            <p>正在探索 AI 与设计的边界，用 Vibe Coding 将想法转化为真实产品</p>
+          </div>
+        </div>
+
+        <div class="hero-icons">
+          <div class="icon-card icon-card-image hero-icon-anim" style="--icon-order: 0">
+            <img src="./素材/figma-5b6a3f4e-5c9e-468c-baa8-92a4a73c49d3.svg?v=20260523-2202" alt="首页" />
+          </div>
+          <div class="icon-card icon-card-image hero-icon-anim" style="--icon-order: 1">
+            <img src="./素材/1.svg" alt="个人介绍" />
+          </div>
+          <div class="icon-card icon-card-image-wide hero-icon-anim" style="--icon-order: 2">
+            <img src="./素材/figma-a70e093d-9dcb-4e3d-83fd-90f1611c102b.svg?v=20260523-2202" alt="精选作品" />
+          </div>
+          <div class="icon-card icon-card-image hero-icon-anim" style="--icon-order: 3">
+            <img src="./素材/2.svg" alt="联系方式" />
+          </div>
+          <div class="icon-card icon-card-image hero-icon-anim" style="--icon-order: 4">
+            <img src="./素材/figma-463bb01f-9162-4929-85fb-b89437dc926d.svg?v=20260523-2202" alt="生活片段" />
+          </div>
+        </div>
+
+        <div class="hero-work-panel" aria-hidden="true">
+          <p class="work-word lets">LET’S</p>
+          <p class="work-word work">WORK</p>
+          <p class="work-word together">TOGETHER</p>
+          <div class="work-profile-line">
+            <span class="left-bracket">(</span>
+            <img class="work-avatar" src="./素材/work-avatar.png?v=20260521-2228" alt="" />
+            <span class="right-bracket">)</span>
+          </div>
+          <p class="work-star">*</p>
+          <p class="work-label name">WANGHAO</p>
+          <p class="work-label role">UX 岗位</p>
+          <p class="work-label chain">全链路设计</p>
+          <img class="work-down" src="./素材/work-down-custom.svg?v=20260524-1048" alt="" />
+        </div>
+
+        <div class="hero-arrow-overlay" aria-hidden="true">
+          <img class="hero-arrow arrow-top-a layer-a" src="./素材/figma-e984eb12-a1af-49d5-92f4-9324cd5f58cc.png" alt="" />
+          <img class="hero-arrow arrow-mid-a layer-a" src="./素材/figma-06f0a798-2bb7-443d-b4f9-99084e53e33d.png" alt="" />
+          <img class="hero-arrow arrow-bottom-a layer-a" src="./素材/figma-cbc4b0ea-29e2-485b-b786-f1d72b5704a5.png" alt="" />
+          <img class="hero-arrow arrow-top-b layer-b" src="./素材/figma-d54efa73-275b-4484-86de-f295882b57c1.png" alt="" />
+          <img class="hero-arrow arrow-mid-b layer-b" src="./素材/figma-818f591b-2028-43c0-af89-5540765f4647.png" alt="" />
+          <img class="hero-arrow arrow-bottom-b layer-b" src="./素材/figma-e148cbf2-d3f4-4364-aea7-a63b5ed3a39a.png" alt="" />
+        </div>
+      </section>
+
+      <nav class="top-nav">
+        <a class="nav-item is-active" href="#home">
+          <span class="nav-arrow-module">
+            <svg class="nav-arrow-svg" viewBox="0 0 26 26" aria-hidden="true">
+              <path d="M4 22 L22 4"></path>
+              <path d="M22 4 L22 14"></path>
+              <path d="M12 4 L22 4"></path>
+            </svg>
+          </span>
+          <span class="nav-label"><span class="nav-label-text">首页</span></span>
+        </a>
+        <a class="nav-item" href="#information">
+          <span class="nav-arrow-module">
+            <svg class="nav-arrow-svg" viewBox="0 0 26 26" aria-hidden="true">
+              <path d="M4 22 L22 4"></path>
+              <path d="M22 4 L22 14"></path>
+              <path d="M12 4 L22 4"></path>
+            </svg>
+          </span>
+          <span class="nav-label"><span class="nav-label-text">个人信息</span></span>
+        </a>
+        <a class="nav-item" href="#works">
+          <span class="nav-arrow-module">
+            <svg class="nav-arrow-svg" viewBox="0 0 26 26" aria-hidden="true">
+              <path d="M4 22 L22 4"></path>
+              <path d="M22 4 L22 14"></path>
+              <path d="M12 4 L22 4"></path>
+            </svg>
+          </span>
+          <span class="nav-label"><span class="nav-label-text">精选作品</span></span>
+        </a>
+        <a class="nav-item" href="#contact">
+          <span class="nav-arrow-module">
+            <svg class="nav-arrow-svg" viewBox="0 0 26 26" aria-hidden="true">
+              <path d="M4 22 L22 4"></path>
+              <path d="M22 4 L22 14"></path>
+              <path d="M12 4 L22 4"></path>
+            </svg>
+          </span>
+          <span class="nav-label"><span class="nav-label-text">联系方式</span></span>
+        </a>
+        <a class="nav-item" href="#life">
+          <span class="nav-arrow-module">
+            <svg class="nav-arrow-svg" viewBox="0 0 26 26" aria-hidden="true">
+              <path d="M4 22 L22 4"></path>
+              <path d="M22 4 L22 14"></path>
+              <path d="M12 4 L22 4"></path>
+            </svg>
+          </span>
+          <span class="nav-label"><span class="nav-label-text">生活片段</span></span>
+        </a>
+      </nav>
+
+      <section class="information section-light" id="information">
+        <header class="section-title">
+          <h2>INFORMATION</h2>
+          <p>个人信息</p>
+        </header>
+
+        <div class="info-grid">
+          <div class="info-column">
+            <article class="info-card">
+              <div class="label label-yellow">University Experience</div>
+              <div class="title-image">
+                <img src="./素材/figma-4034584c-0795-4e24-ad27-2be8702d07df.png" alt="" />
+                <div class="overlay-title">大学经历</div>
+              </div>
+              <div class="cover cover-yellow cover-layered">
+                <img
+                  class="cover-university"
+                  src="./素材/figma-a95e6a29-8795-4ca3-93a5-f9814fe68a5e.svg?v=20260523-2154"
+                  alt=""
+                />
+                <div class="cover-stars-overlay cover-stars-university" aria-hidden="true">
+                  <img class="cover-star-item star-a" src="./素材/star-left-hd.svg" alt="" />
+                  <img class="cover-star-item star-b" src="./素材/star-center-hd.svg" alt="" />
+                  <img class="cover-star-item star-c" src="./素材/star-right-hd.svg" alt="" />
+                </div>
+              </div>
+              <p>2019年7月在读于郑州轻工业大学产品设计专业，深入学习视觉传达、交互设计、设计心理学、产品设计等课程</p>
+            </article>
+
+            <article class="info-card">
+              <div class="label label-blue">Company Experience</div>
+              <div class="title-image">
+                <img src="./素材/figma-4034584c-0795-4e24-ad27-2be8702d07df.png" alt="" />
+                <div class="overlay-title">金山办公</div>
+              </div>
+              <div class="cover cover-blue cover-layered">
+                <img class="cover-company" src="./素材/info-cover-company-hd.png" alt="" />
+                <div class="cover-stars-overlay cover-stars-company" aria-hidden="true">
+                  <img class="cover-star-item star-a" src="./素材/star-left-hd.svg" alt="" />
+                  <img class="cover-star-item star-b" src="./素材/star-center-hd.svg" alt="" />
+                  <img class="cover-star-item star-c" src="./素材/star-right-hd.svg" alt="" />
+                </div>
+              </div>
+              <p>2023年7月到至今入职金山办公，担任体验设计师，负责WPS Office产品的多平台业务，主要参与项目的全链路</p>
+            </article>
+          </div>
+
+          <div class="info-column offset-top">
+            <article class="info-card">
+              <div class="label label-blue">Company Experience</div>
+              <div class="title-image">
+                <img src="./素材/figma-4034584c-0795-4e24-ad27-2be8702d07df.png" alt="" />
+                <div class="overlay-title">滴滴</div>
+              </div>
+              <div class="cover cover-blue cover-layered">
+                <img class="cover-company" src="./素材/info-cover-company-hd.png" alt="" />
+                <div class="cover-stars-overlay cover-stars-company" aria-hidden="true">
+                  <img class="cover-star-item star-a" src="./素材/star-left-hd.svg" alt="" />
+                  <img class="cover-star-item star-b" src="./素材/star-center-hd.svg" alt="" />
+                  <img class="cover-star-item star-c" src="./素材/star-right-hd.svg" alt="" />
+                </div>
+              </div>
+              <p>2022年5月在滴滴担任实习生，主要参与企业内部服务系统UI设计及宣传物料设计、24 节气插图设计等</p>
+            </article>
+
+            <article class="info-card">
+              <div class="label label-green">The future is bright</div>
+              <div class="title-image">
+                <img src="./素材/figma-4034584c-0795-4e24-ad27-2be8702d07df.png" alt="" />
+                <div class="overlay-title">未来可期</div>
+              </div>
+              <div class="cover cover-green cover-layered">
+                <img class="cover-future" src="./素材/info-cover-future-question.png?v=20260523-1449" alt="" />
+                <div class="cover-stars-overlay cover-stars-future" aria-hidden="true">
+                  <img class="cover-star-item star-a" src="./素材/star-left-hd.svg" alt="" />
+                  <img class="cover-star-item star-b" src="./素材/star-center-hd.svg" alt="" />
+                  <img class="cover-star-item star-c" src="./素材/star-right-hd.svg" alt="" />
+                </div>
+              </div>
+              <p>/</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="works section-cream" id="works">
+        <header class="section-title">
+          <h2>SELECTED WORKS</h2>
+          <p>精选作品</p>
+        </header>
+
+        <article class="work-row">
+          <div class="work-image-panel">
+            <img src="./素材/work-font-panel-user.png?v=20260523-1720" alt="云字体面板" />
+          </div>
+          <div class="work-content">
+            <img class="work-tag-bg" src="./素材/figma-992f45cd-b2af-4401-b97c-dfcbecb8e764.png" alt="" />
+            <div class="work-tag">交互设计</div>
+            <h3>云字体面板</h3>
+            <p>基于公司降低负面反馈的战略目标，注意到云字体面板用户反馈量大，考虑到字体面板是作为用户编写过程中的核心路径，所以有了云字体面板的改造专项以系统性地解决体验痛点</p>
+            <button
+              class="arrow-btn"
+              aria-label="查看详情"
+              data-work-title="云字体面板"
+              data-work-url="https://www.kdocs.cn/l/clB0kkmpp5au"
+            >
+              <svg class="icon-arrow" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="M2 9H15" />
+                <path d="M10.5 4.5L15 9L10.5 13.5" />
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="work-row">
+          <div class="work-image-panel">
+            <img src="./素材/work-newbie-user.png?v=20260523-2355" alt="新手引导" />
+          </div>
+          <div class="work-content">
+            <img class="work-tag-bg" src="./素材/figma-992f45cd-b2af-4401-b97c-dfcbecb8e764.png" alt="" />
+            <div class="work-tag">视觉设计</div>
+            <h3>新手引导</h3>
+            <p>目前 WPS Office 并为对新用户做精细化运营，缺乏培养使用习惯的路径，不利于新用户留存。因此，我们希望为用户提供一条成长路径，让用户能够从 知道 → 试用 → 常用 循序渐进地掌握 WPS Office 的功能</p>
+            <button
+              class="arrow-btn"
+              aria-label="查看详情"
+              data-work-title="新手引导"
+              data-work-url="https://www.kdocs.cn/l/clB0kkmpp5au"
+            >
+              <svg class="icon-arrow" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="M2 9H15" />
+                <path d="M10.5 4.5L15 9L10.5 13.5" />
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="work-row">
+          <div class="work-image-panel">
+            <img src="./素材/work-ai-user.png?v=20260523-1720" alt="AI 尝试" />
+          </div>
+          <div class="work-content">
+            <img class="work-tag-bg" src="./素材/figma-992f45cd-b2af-4401-b97c-dfcbecb8e764.png" alt="" />
+            <div class="work-tag">AI 设计</div>
+            <h3>AI 尝试</h3>
+            <p>我是一名有 3 年经验的UX设计师，怀着“空杯心态”探索 AI，把想法变成可落地产品；我相信 AI 让设计师更有力量，而非取代</p>
+            <button
+              class="arrow-btn"
+              aria-label="查看详情"
+              data-work-title="AI 尝试"
+              data-work-url="https://www.kdocs.cn/l/clB0kkmpp5au"
+            >
+              <svg class="icon-arrow" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="M2 9H15" />
+                <path d="M10.5 4.5L15 9L10.5 13.5" />
+              </svg>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <section class="contact section-cream" id="contact">
+        <header class="section-title">
+          <h2>CONTACT DETAILS</h2>
+          <p>联系方式</p>
+        </header>
+
+        <div class="contact-grid">
+          <article class="contact-card">
+            <div class="contact-top">
+              <img class="contact-tag-bg" src="./素材/figma-5f91aeb7-da88-4a06-9193-4a516469b24d.png" alt="" />
+              <div class="contact-tag">WeChat</div>
+              <img class="contact-ill" src="./素材/contact-wechat-6266-18460.png?v=20260523-1728" alt="微信" />
+            </div>
+            <div class="contact-bottom">微信：w182355092 或者 18235509296</div>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-top">
+              <img class="contact-tag-bg" src="./素材/figma-5f91aeb7-da88-4a06-9193-4a516469b24d.png" alt="" />
+              <div class="contact-tag">Phone</div>
+              <img class="contact-ill contact-ill-phone" src="./素材/contact-phone-6266-18460.png?v=20260523-1821" alt="电话" />
+            </div>
+            <div class="contact-bottom">电话：18235509296</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="life" id="life">
+        <header class="life-header">
+          <div class="section-title white">
+            <h2>LIFE MOMENTS</h2>
+            <p>生活片段</p>
+          </div>
+          <div class="life-arrows">
+            <button class="life-arrow dark life-arrow-prev" type="button" aria-label="上一张">
+              <svg class="icon-arrow icon-arrow-left" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="M2 9H15" />
+                <path d="M10.5 4.5L15 9L10.5 13.5" />
+              </svg>
+            </button>
+            <button class="life-arrow yellow life-arrow-next" type="button" aria-label="下一张">
+              <svg class="icon-arrow" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="M2 9H15" />
+                <path d="M10.5 4.5L15 9L10.5 13.5" />
+              </svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="moments-track" id="moments-track">
+          <article class="moment-card active">
+            <img class="moment-photo" src="./素材/figma-dd9054a8-5d7e-4d9d-aea9-6160532f5b67.png" alt="" />
+            <div class="moment-info">
+              <div class="stars">
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+              </div>
+              <p>生活中胶水与机甲的魔法师，喜欢拼装高达、机甲等</p>
+            </div>
+          </article>
+
+          <article class="moment-card">
+            <img class="moment-photo" src="./素材/figma-f6dea4b8-7019-46b7-be71-bbc69702fde9.jpg" alt="" />
+            <div class="moment-info">
+              <div class="stars">
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+              </div>
+              <p>世界那么大，我想去看看～</p>
+            </div>
+          </article>
+
+          <article class="moment-card">
+            <img class="moment-photo" src="./素材/life-billiards-user.png?v=20260523-1942" alt="" />
+            <div class="moment-info">
+              <div class="stars">
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+              </div>
+              <p>假期化身球童，琢磨每一杆的角度与命运</p>
+            </div>
+          </article>
+
+          <article class="moment-card">
+            <img class="moment-photo" src="./素材/life-cos-user.png?v=20260523-1942" alt="" />
+            <div class="moment-info">
+              <div class="stars">
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+              </div>
+              <p>二次元的隐形旅者，但我不懂cos</p>
+            </div>
+          </article>
+
+          <article class="moment-card">
+            <img class="moment-photo" src="./素材/life-cat-user.png?v=20260523-1942" alt="" />
+            <div class="moment-info">
+              <div class="stars">
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+                <img src="./素材/figma-72f19efe-07ca-495b-a279-4da8b3bb54b3.svg" alt="" />
+              </div>
+              <p>喵星人的奴仆，享受“被毛茸茸统治”的日常小确幸</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="footer-art">
+        <div class="footer-art-board" id="footer-playground" aria-label="可交互图形区域">
+          <div class="floating-shape shape" data-x="140" data-y="220" data-vx="6" data-vy="1" data-radius="122" style="--size: 244px">
+            <img class="shape-image" src="./素材/footer-star-orange.png" alt="" />
+          </div>
+          <div class="floating-shape shape" data-x="290" data-y="390" data-vx="-4" data-vy="1" data-radius="112" style="--size: 224px">
+            <img class="shape-image" src="./素材/footer-star-blue.png" alt="" />
+          </div>
+          <div class="floating-shape shape" data-x="680" data-y="210" data-vx="-3" data-vy="1" data-radius="101" style="--size: 203px">
+            <img class="shape-image" src="./素材/footer-star-white.png" alt="" />
+          </div>
+          <div class="floating-shape shape" data-x="1240" data-y="300" data-vx="-4" data-vy="1" data-radius="127" style="--size: 254px">
+            <img class="shape-image" src="./素材/footer-flower-white.png" alt="" />
+          </div>
+          <div class="floating-shape shape" data-x="1270" data-y="690" data-vx="-3" data-vy="-1" data-radius="122" style="--size: 244px">
+            <img class="shape-image" src="./素材/footer-flower-orange.png" alt="" />
+          </div>
+          <div class="floating-shape shape" data-x="960" data-y="710" data-vx="-2" data-vy="-2" data-radius="112" data-angle="0.35" style="--size: 224px">
+            <img class="shape-image" src="./素材/footer-square-blue.png" alt="" />
+          </div>
+          <div class="floating-shape shape shape-number-image" data-x="620" data-y="610" data-vx="2" data-vy="-1" data-radius="228" data-angle="-0.33" style="--size: 455px; --w: 455px; --h: 244px">
+            <img class="shape-image" src="./素材/footer-number.png" alt="18235509296" />
+          </div>
+          <div class="floating-shape shape shape-number-image" data-x="470" data-y="660" data-vx="2" data-vy="1" data-radius="134" data-angle="-0.08" style="--size: 270px; --w: 270px; --h: 95px">
+            <img class="shape-image" src="./素材/footer-2026-blue.png?v=20260523-2059" alt="2026" />
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./vendor/gsap.min.js"></script>
+    <script src="./vendor/ScrollTrigger.min.js"></script>
+    <script src="./drag-collision-engine.js"></script>
+    <script>
+      (() => {
+        const navItems = Array.from(document.querySelectorAll(".top-nav .nav-item"));
+        if (!navItems.length) return;
+        const navMappings = navItems
+          .map((item) => {
+            const hash = item.getAttribute("href");
+            if (!hash) return null;
+            return { item, hash, section: document.querySelector(hash) };
+          })
+          .filter((entry) => entry && entry.section);
+        if (!navMappings.length) return;
+
+        let currentActiveHash = null;
+        const setActiveItem = (targetHash) => {
+          let matched = navItems.find((item) => item.getAttribute("href") === targetHash);
+          if (!matched) matched = navItems[0];
+          const nextHash = matched.getAttribute("href") || "#home";
+          navItems.forEach((item) => item.classList.toggle("is-active", item === matched));
+          if (nextHash !== currentActiveHash) {
+            currentActiveHash = nextHash;
+            window.dispatchEvent(
+              new CustomEvent("section-active-change", {
+                detail: { hash: nextHash },
+              })
+            );
+          }
+        };
+
+        const getActiveHashByViewport = () => {
+          if (window.pageYOffset <= 8) return "#home";
+          const anchorLine = window.innerHeight * 0.35;
+          let fallbackHash = navMappings[0].hash;
+
+          for (let i = 0; i < navMappings.length; i += 1) {
+            const { hash, section } = navMappings[i];
+            const rect = section.getBoundingClientRect();
+            if (rect.top <= anchorLine) fallbackHash = hash;
+            if (rect.top <= anchorLine && rect.bottom > anchorLine) return hash;
+          }
+
+          return fallbackHash;
+        };
+
+        let ticking = false;
+        const syncNavByScroll = () => {
+          setActiveItem(getActiveHashByViewport());
+          ticking = false;
+        };
+        const requestSyncNav = () => {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(syncNavByScroll);
+        };
+
+        navItems.forEach((item) => {
+          item.addEventListener("click", (event) => {
+            const hash = item.getAttribute("href");
+            if (!hash) return;
+            event.preventDefault();
+            setActiveItem(hash);
+
+            const target = document.querySelector(hash);
+            if (!target) return;
+
+            const targetTop =
+              hash === "#home" ? 0 : target.getBoundingClientRect().top + window.pageYOffset;
+            window.scrollTo({ top: targetTop, behavior: "smooth" });
+
+            if (window.history && window.history.replaceState) {
+              window.history.replaceState(null, "", window.location.pathname + window.location.search);
+            }
+          });
+        });
+
+        window.addEventListener("scroll", requestSyncNav, { passive: true });
+        window.addEventListener("resize", requestSyncNav);
+        requestSyncNav();
+      })();
+
+      (() => {
+        if (!window.gsap) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const heroBadge = document.querySelector(".hero-badge");
+        const heroTitle = document.querySelector(".hero-title-block h1");
+        const heroDesc = document.querySelector(".hero-title-block p");
+        if (!heroBadge || !heroTitle || !heroDesc) return;
+
+        const gsap = window.gsap;
+        gsap.set([heroBadge, heroTitle, heroDesc], { autoAlpha: 0 });
+        gsap.set(heroBadge, { y: 14, force3D: true });
+        gsap.set(heroTitle, { y: 20, force3D: true });
+        gsap.set(heroDesc, { y: 12, force3D: true });
+
+        gsap
+          .timeline({ defaults: { ease: "power2.out" } })
+          .to(heroBadge, { autoAlpha: 1, y: 0, duration: 0.45 }, 0.06)
+          .to(heroTitle, { autoAlpha: 1, y: 0, duration: 0.62 }, 0.22)
+          .to(heroDesc, { autoAlpha: 1, y: 0, duration: 0.48 }, 0.42);
+      })();
+
+      (() => {
+        if (!window.gsap) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const heroIcons = Array.from(document.querySelectorAll(".hero-icon-anim"));
+        if (heroIcons.length !== 5) return;
+
+        const gsap = window.gsap;
+        gsap.set(heroIcons, { scale: 1, transformOrigin: "center center", force3D: true });
+
+        const iconLoop = gsap
+          .timeline({
+            repeat: -1,
+            repeatDelay: 0.1,
+            defaults: { ease: "power2.inOut" },
+          })
+          .to(heroIcons, {
+            scale: 0,
+            duration: 0.42,
+            stagger: {
+              each: 0.1,
+              from: "start",
+            },
+          })
+          .to(
+            heroIcons,
+            {
+              scale: 1,
+              duration: 0.55,
+              stagger: {
+                each: 0.12,
+                from: "start",
+              },
+            },
+            "+=0.02"
+          );
+
+        const stopIconLoopOnScroll = () => {
+          if (window.scrollY <= 8) return;
+          iconLoop.kill();
+          gsap.set(heroIcons, { scale: 1 });
+          window.removeEventListener("scroll", stopIconLoopOnScroll);
+        };
+
+        window.addEventListener("scroll", stopIconLoopOnScroll, { passive: true });
+        stopIconLoopOnScroll();
+      })();
+
+      (() => {
+        if (!window.gsap) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const infoSection = document.getElementById("information");
+        if (!infoSection) return;
+
+        const infoTitle = infoSection.querySelector(".section-title");
+        const infoCards = Array.from(infoSection.querySelectorAll(".info-card"));
+        if (!infoTitle || infoCards.length !== 4) return;
+
+        const gsap = window.gsap;
+
+        const infoRevealItems = [infoTitle, ...infoCards];
+        // Keep information cards fully opaque to avoid gray/fade perception while scrolling.
+        gsap.set(infoRevealItems, { autoAlpha: 1, y: 30, force3D: true });
+        const infoRevealTl = gsap.timeline({ paused: true, defaults: { ease: "power2.out" } }).to(
+          infoRevealItems,
+          {
+            y: 0,
+            duration: 0.78,
+            stagger: 0.2,
+          }
+        );
+
+        let infoHasPlayed = false;
+        const syncInfoRevealByHash = (hash) => {
+          if (hash === "#information") {
+            if (!infoHasPlayed) {
+              infoHasPlayed = true;
+              infoRevealTl.play(0);
+              return;
+            }
+            infoRevealTl.pause(1);
+            return;
+          }
+
+          if (!infoHasPlayed) {
+            infoRevealTl.pause(0);
+            return;
+          }
+          infoRevealTl.pause(1);
+        };
+
+        window.addEventListener("section-active-change", (event) => {
+          const nextHash = event?.detail?.hash || "#home";
+          syncInfoRevealByHash(nextHash);
+        });
+
+        const currentActiveItem = document.querySelector(".top-nav .nav-item.is-active");
+        const currentHash = currentActiveItem?.getAttribute("href") || "#home";
+        syncInfoRevealByHash(currentHash);
+      })();
+
+      (() => {
+        if (!window.gsap) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const worksSection = document.getElementById("works");
+        if (!worksSection) return;
+
+        const worksTitle = worksSection.querySelector(".section-title");
+        const worksRows = Array.from(worksSection.querySelectorAll(".work-row"));
+        if (!worksTitle || worksRows.length !== 3) return;
+
+        const gsap = window.gsap;
+        const worksRevealItems = [worksTitle, ...worksRows];
+        // Keep works section fully opaque to prevent gray/fade perception.
+        gsap.set(worksRevealItems, { autoAlpha: 1, y: 30, force3D: true });
+
+        const worksRevealTl = gsap.timeline({ paused: true, defaults: { ease: "power2.out" } }).to(
+          worksRevealItems,
+          {
+            y: 0,
+            duration: 0.9,
+            stagger: 0.225,
+          }
+        );
+
+        let worksHasPlayed = false;
+        const syncWorksRevealByHash = (hash) => {
+          if (hash === "#works") {
+            if (!worksHasPlayed) {
+              worksHasPlayed = true;
+              worksRevealTl.play(0);
+              return;
+            }
+            worksRevealTl.pause(1);
+            return;
+          }
+
+          if (!worksHasPlayed) {
+            worksRevealTl.pause(0);
+            return;
+          }
+          worksRevealTl.pause(1);
+        };
+
+        window.addEventListener("section-active-change", (event) => {
+          const nextHash = event?.detail?.hash || "#home";
+          syncWorksRevealByHash(nextHash);
+        });
+
+        const currentActiveItem = document.querySelector(".top-nav .nav-item.is-active");
+        const currentHash = currentActiveItem?.getAttribute("href") || "#home";
+        syncWorksRevealByHash(currentHash);
+      })();
+
+      (() => {
+        if (!window.gsap) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const contactSection = document.getElementById("contact");
+        if (!contactSection) return;
+
+        const contactTitle = contactSection.querySelector(".section-title");
+        const contactGrid = contactSection.querySelector(".contact-grid");
+        if (!contactTitle || !contactGrid) return;
+
+        const gsap = window.gsap;
+        const contactRevealItems = [contactTitle, contactGrid];
+        gsap.set(contactRevealItems, { autoAlpha: 1, y: 22, force3D: true });
+
+        const contactRevealTl = gsap.timeline({ paused: true, defaults: { ease: "power2.out" } }).to(
+          contactRevealItems,
+          {
+            y: 0,
+            duration: 0.85,
+            stagger: 0.22,
+          }
+        );
+
+        let contactHasPlayed = false;
+        const syncContactRevealByHash = (hash) => {
+          if (hash === "#contact") {
+            if (!contactHasPlayed) {
+              contactHasPlayed = true;
+              contactRevealTl.play(0);
+              return;
+            }
+            contactRevealTl.pause(1);
+            return;
+          }
+
+          if (!contactHasPlayed) {
+            contactRevealTl.pause(0);
+            return;
+          }
+          contactRevealTl.pause(1);
+        };
+
+        window.addEventListener("section-active-change", (event) => {
+          const nextHash = event?.detail?.hash || "#home";
+          syncContactRevealByHash(nextHash);
+        });
+
+        const currentActiveItem = document.querySelector(".top-nav .nav-item.is-active");
+        const currentHash = currentActiveItem?.getAttribute("href") || "#home";
+        syncContactRevealByHash(currentHash);
+      })();
+
+      (() => {
+        if (!window.gsap) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const lifeSection = document.getElementById("life");
+        if (!lifeSection) return;
+
+        const lifeHeader = lifeSection.querySelector(".life-header");
+        const momentsTrack = lifeSection.querySelector(".moments-track");
+        if (!lifeHeader || !momentsTrack) return;
+
+        const gsap = window.gsap;
+        const lifeRevealItems = [lifeHeader, momentsTrack];
+        gsap.set(lifeRevealItems, { autoAlpha: 1, y: 22, force3D: true });
+
+        const lifeRevealTl = gsap.timeline({ paused: true, defaults: { ease: "power2.out" } }).to(
+          lifeRevealItems,
+          {
+            y: 0,
+            duration: 0.9,
+            stagger: 0.24,
+          }
+        );
+
+        let lifeHasPlayed = false;
+        const syncLifeRevealByHash = (hash) => {
+          if (hash === "#life") {
+            if (!lifeHasPlayed) {
+              lifeHasPlayed = true;
+              lifeRevealTl.play(0);
+              return;
+            }
+            lifeRevealTl.pause(1);
+            return;
+          }
+
+          if (!lifeHasPlayed) {
+            lifeRevealTl.pause(0);
+            return;
+          }
+          lifeRevealTl.pause(1);
+        };
+
+        window.addEventListener("section-active-change", (event) => {
+          const nextHash = event?.detail?.hash || "#home";
+          syncLifeRevealByHash(nextHash);
+        });
+
+        const currentActiveItem = document.querySelector(".top-nav .nav-item.is-active");
+        const currentHash = currentActiveItem?.getAttribute("href") || "#home";
+        syncLifeRevealByHash(currentHash);
+      })();
+
+      (() => {
+        const track = document.getElementById("moments-track");
+        const prevBtn = document.querySelector(".life-arrow-prev");
+        const nextBtn = document.querySelector(".life-arrow-next");
+        if (!track || !prevBtn || !nextBtn) return;
+
+        const cards = Array.from(track.querySelectorAll(".moment-card"));
+        if (cards.length <= 1) return;
+
+        const getGap = () => {
+          const styles = window.getComputedStyle(track);
+          const gapValue = parseFloat(styles.columnGap || styles.gap || "24");
+          return Number.isNaN(gapValue) ? 24 : gapValue;
+        };
+
+        const getStep = () => {
+          if (cards[1]) return cards[1].offsetLeft - cards[0].offsetLeft;
+          return cards[0].offsetWidth + getGap();
+        };
+
+        const getMaxSelectableIndex = () => Math.max(0, cards.length - 1);
+        const getMaxScrollLeft = () => Math.max(0, track.scrollWidth - track.clientWidth);
+
+        let currentIndex = 0;
+
+        const render = (smooth = true) => {
+          const maxSelectableIndex = getMaxSelectableIndex();
+          currentIndex = Math.min(Math.max(currentIndex, 0), maxSelectableIndex);
+
+          const left = Math.min(currentIndex * getStep(), getMaxScrollLeft());
+          track.scrollTo({ left, behavior: smooth ? "smooth" : "auto" });
+
+          cards.forEach((card, index) => {
+            card.classList.toggle("active", index === currentIndex);
+          });
+
+          prevBtn.disabled = currentIndex === 0;
+          nextBtn.disabled = currentIndex === maxSelectableIndex;
+        };
+
+        prevBtn.addEventListener("click", () => {
+          currentIndex -= 1;
+          render();
+        });
+
+        nextBtn.addEventListener("click", () => {
+          currentIndex += 1;
+          render();
+        });
+
+        window.addEventListener("resize", () => render(false));
+        render(false);
+      })();
+
+      (() => {
+        if (!window.gsap || !window.ScrollTrigger) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const hero = document.querySelector(".hero");
+        const heroInner = document.querySelector(".hero-inner");
+        const iconsTrack = document.querySelector(".hero-icons");
+        const icons = Array.from(document.querySelectorAll(".hero-icon-anim"));
+        const workPanel = document.querySelector(".hero-work-panel");
+        const arrowsOverlay = document.querySelector(".hero-arrow-overlay");
+        const arrowTopA = document.querySelector(".arrow-top-a");
+        const arrowMidA = document.querySelector(".arrow-mid-a");
+        const arrowBottomA = document.querySelector(".arrow-bottom-a");
+        const arrowTopB = document.querySelector(".arrow-top-b");
+        const arrowMidB = document.querySelector(".arrow-mid-b");
+        const arrowBottomB = document.querySelector(".arrow-bottom-b");
+        const workLets = workPanel.querySelector(".work-word.lets");
+        const workWordMain = workPanel.querySelector(".work-word.work");
+        const workTogether = workPanel.querySelector(".work-word.together");
+        const workStar = workPanel.querySelector(".work-star");
+        const workName = workPanel.querySelector(".work-label.name");
+        const workRole = workPanel.querySelector(".work-label.role");
+        const workChain = workPanel.querySelector(".work-label.chain");
+        const workDown = workPanel.querySelector(".work-down");
+        const leftBracket = workPanel.querySelector(".left-bracket");
+        const rightBracket = workPanel.querySelector(".right-bracket");
+        const workAvatar = workPanel.querySelector(".work-avatar");
+        if (!hero || !heroInner || !iconsTrack || !workPanel || !arrowsOverlay || icons.length !== 5)
+          return;
+        if (!arrowTopA || !arrowMidA || !arrowBottomA || !arrowTopB || !arrowMidB || !arrowBottomB)
+          return;
+        if (
+          !workLets ||
+          !workWordMain ||
+          !workTogether ||
+          !workStar ||
+          !workName ||
+          !workRole ||
+          !workChain ||
+          !workDown ||
+          !leftBracket ||
+          !rightBracket ||
+          !workAvatar
+        )
+          return;
+
+        const workRevealGroupA = [workName, workLets];
+        const workRevealGroupB = [workWordMain];
+        const workRevealGroupC = [workStar, leftBracket, workAvatar, rightBracket, workRole];
+        const workRevealGroupD = [workChain, workTogether, workDown];
+        const allWorkRevealItems = [
+          ...workRevealGroupA,
+          ...workRevealGroupB,
+          ...workRevealGroupC,
+          ...workRevealGroupD,
+        ];
+
+        const gsap = window.gsap;
+        gsap.registerPlugin(window.ScrollTrigger);
+        let nearTopResetDone = false;
+
+        const resetHeroStage = () => {
+          gsap.set(heroInner, { y: 0, opacity: 1 });
+          gsap.set(iconsTrack, {
+            x: 0,
+            y: 0,
+            scale: 1,
+            autoAlpha: 1,
+            transformOrigin: "left top",
+            force3D: true,
+          });
+          gsap.set(icons, { y: 0, force3D: true });
+          gsap.set(workPanel, { autoAlpha: 0 });
+          gsap.set(allWorkRevealItems, { autoAlpha: 0 });
+          gsap.set(workRevealGroupA, { y: 18, force3D: true });
+          gsap.set(workRevealGroupB, { y: 22, force3D: true });
+          gsap.set(workRevealGroupC, { y: 26, force3D: true });
+          gsap.set(workRevealGroupD, { y: 30, force3D: true });
+          gsap.set(arrowsOverlay, { autoAlpha: 0 });
+          gsap.set([arrowTopA, arrowMidA, arrowBottomA], { autoAlpha: 1 });
+          gsap.set(arrowTopA, { x: -1936, force3D: true });
+          gsap.set(arrowMidA, { x: -1882, force3D: true });
+          gsap.set(arrowBottomA, { x: -1891, force3D: true });
+          gsap.set(arrowTopB, { x: -2432, autoAlpha: 0, force3D: true });
+          gsap.set(arrowMidB, { x: -1932, autoAlpha: 0, force3D: true });
+          gsap.set(arrowBottomB, { x: -2092, autoAlpha: 0, force3D: true });
+        };
+
+        resetHeroStage();
+
+        const timeline = gsap.timeline({
+          defaults: { ease: "none" },
+          scrollTrigger: {
+            id: "hero-scroll-sequence",
+            trigger: hero,
+            start: "top top",
+            end: "+=4000",
+            scrub: 0.5,
+            pin: true,
+            anticipatePin: 1,
+            onLeaveBack: resetHeroStage,
+            onUpdate: (self) => {
+              if (self.progress <= 0.002 && self.direction < 0 && !nearTopResetDone) {
+                nearTopResetDone = true;
+                resetHeroStage();
+                return;
+              }
+              if (self.progress > 0.02 && nearTopResetDone) {
+                nearTopResetDone = false;
+              }
+            },
+          },
+        });
+
+        timeline
+          .to(heroInner, { y: -33, opacity: 0.4, duration: 1.35 }, 0)
+          .to(iconsTrack, { y: -183, duration: 1.35 }, 0)
+          .to(icons[0], { y: 0, duration: 1.25 }, 0)
+          .to(icons[1], { y: 40, duration: 1.25 }, 0.04)
+          .to(icons[2], { y: 80, duration: 1.25 }, 0.08)
+          .to(icons[3], { y: 120, duration: 1.25 }, 0.12)
+          .to(icons[4], { y: 150, duration: 1.25 }, 0.16)
+          .to(icons, { y: 0, duration: 1.05, stagger: 0.04 }, 1.45)
+          .to(heroInner, { opacity: 0, duration: 1.05 }, 1.45)
+          .to(iconsTrack, { y: -183, duration: 0.35 }, 2.45)
+          .to(iconsTrack, { x: 173.7, y: -150.75, scale: 0.7, duration: 0.95 }, 2.8)
+          .to(arrowsOverlay, { autoAlpha: 1, duration: 0.08 }, 3.58)
+          .to(arrowTopA, { x: 292, duration: 1.35 }, 3.65)
+          .to(arrowMidA, { x: 0, duration: 1.35 }, 3.65)
+          .to(arrowBottomA, { x: 155, duration: 1.35 }, 3.65)
+          .to([arrowTopB, arrowMidB, arrowBottomB], { autoAlpha: 1, duration: 0.15 }, 4.32)
+          .to(arrowTopB, { x: 281, duration: 1.05 }, 4.32)
+          .to(arrowMidB, { x: 0, duration: 1.05 }, 4.32)
+          .to(arrowBottomB, { x: 451, duration: 1.05 }, 4.32)
+          .to(workPanel, { autoAlpha: 1, duration: 0.24 }, 5.92)
+          .to(
+            workRevealGroupA,
+            {
+              autoAlpha: 1,
+              y: 0,
+              duration: 0.5,
+              stagger: 0.08,
+            },
+            5.96
+          )
+          .to(
+            workRevealGroupB,
+            {
+              autoAlpha: 1,
+              y: 0,
+              duration: 0.52,
+            },
+            6.24
+          )
+          .to(
+            workRevealGroupC,
+            {
+              autoAlpha: 1,
+              y: 0,
+              duration: 0.56,
+              stagger: 0.05,
+            },
+            6.52
+          )
+          .to(
+            workRevealGroupD,
+            {
+              autoAlpha: 1,
+              y: 0,
+              duration: 0.6,
+              stagger: 0.07,
+            },
+            6.84
+          )
+          .set([arrowTopA, arrowMidA, arrowBottomA], { autoAlpha: 0 }, 5.2)
+          .to(arrowTopB, { x: 2681, duration: 1.6 }, 5.55)
+          .to(arrowMidB, { x: 2400, duration: 1.6 }, 5.55)
+          .to(arrowBottomB, { x: 2851, duration: 1.6 }, 5.55)
+          .to(iconsTrack, { autoAlpha: 0, duration: 0.16 }, 4.35);
+      })();
+
+      (() => {
+        const worksSection = document.getElementById("works");
+        if (!worksSection) return;
+
+        const openButtons = Array.from(worksSection.querySelectorAll(".arrow-btn"));
+        if (!openButtons.length) return;
+
+        // Update this single URL later when you provide the stable destination.
+        const stableWorksUrl = "https://www.kdocs.cn/l/cpk6wojCoLeB";
+
+        const openStableUrl = (button) => {
+          const fallbackUrl = button?.dataset?.workUrl || "https://www.kdocs.cn/l/clB0kkmpp5au";
+          const targetUrl = stableWorksUrl || fallbackUrl;
+          window.open(targetUrl, "_blank", "noopener,noreferrer");
+        };
+
+        openButtons.forEach((btn) => {
+          btn.addEventListener("click", () => openStableUrl(btn));
+        });
+      })();
+
+      (() => {
+        const board = document.getElementById("footer-playground");
+        if (!board || !window.DragCollisionEngine) return;
+
+        const engine = new window.DragCollisionEngine({
+          layer: board,
+          bounds: board,
+          selector: ".shape",
+          boundsPad: 12,
+          boundsInsetBottom: 92,
+          gravity: 24,
+          dragFollow: 0.5,
+          restitution: 0.78,
+          friction: 0.994,
+          activeFriction: 0.8,
+          centerPull: 0.01,
+          settleAtStart: true,
+          rotateAfterDrag: true,
+          onUpdate: (body) => {
+            const w = body.el.offsetWidth || body.size;
+            const h = body.el.offsetHeight || body.size;
+            body.el.style.transform = `translate3d(${body.x - w / 2}px, ${body.y - h / 2}px, 0) rotate(${body.angle}rad)`;
+          },
+        }).init();
+
+        board.addEventListener("mouseleave", () => {
+          if (engine.active) {
+            engine.active.el.classList.remove("is-active");
+            engine.active = null;
+            engine.pointer.id = null;
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
